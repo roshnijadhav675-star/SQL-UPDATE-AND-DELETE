@@ -18,7 +18,7 @@ I am building my SQL fundamentals through hands-on exercises, query writing, pro
 
 - **Database:** MySQL
 - **Language:** SQL
-- **Platform:** MySQL Workbench
+- **Platform:** MySQL Workbench 
 
 ## 📚 Topics Covered
 
@@ -39,6 +39,7 @@ I am building my SQL fundamentals through hands-on exercises, query writing, pro
 - ON DELETE CASCADE
 - ON UPDATE CASCADE
 - ON DELETE SET NULL
+- delete
 
 ### 3. Data Manipulation
 - INSERT
