@@ -40,8 +40,7 @@ I am building my SQL fundamentals through hands-on exercises, query writing, pro
 - ON DELETE CASCADE
 - ON UPDATE CASCADE
 - ON DELETE SET NULL
-- delete
-
+- DELETE
 ### 3. Data Manipulation
 - INSERT
 - UPDATE
@@ -69,10 +68,6 @@ I am building my SQL fundamentals through hands-on exercises, query writing, pro
 - AVG()
 - MIN()
 - MAX()
-
-## 🗂️ Database Project
-
-For practice, I created a database named `SQL_PRACTICE` with three tables:
 
 | Table | Description |
 |---|---|
