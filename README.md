@@ -13,6 +13,7 @@ I am building my SQL fundamentals through hands-on exercises, query writing, pro
 - Perform data manipulation using SQL.
 - Solve SQL problems for technical interviews and placements.
 - Prepare for LeetCode SQL challenges.
+- Done for 2 LeetCode Question.   
 
 ## 🛠️ Technologies Used
 
